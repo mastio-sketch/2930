@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sore</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Pastikan tinggi body minimal 100% tinggi viewport */
+            margin: 0;
+            background-color: #000; /* Latar belakang hitam seperti di gambar */
+            color: #fff;
+        }
+        h1 {
+            color: #fff;
+            margin-bottom: 20px;
+        }
+        .video-container {
+            position: relative;
+            /* Ukuran kontainer responsif, aspek rasio 16:9 */
+            width: 90%; /* Sesuaikan lebar sesuai keinginan */
+            max-width: 960px; /* Batasi lebar maksimum */
+            padding-bottom: 56.25%; /* (9 / 16) * 100% untuk aspek rasio 16:9 */
+            height: 0;
+            overflow: hidden;
+            background-color: #000; /* Latar belakang hitam untuk iframe */
+            border: 1px solid #333; /* Opsional: border tipis */
+            box-shadow: 0 0 10px rgba(0, 255, 0, 0.3); /* Opsional: sedikit efek cahaya hijau */
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        /* Style untuk tombol "Download limit used" seperti yang terlihat di gambar */
+        .download-limit-info {
+            color: limegreen; /* Warna hijau cerah */
+            font-size: 0.9em;
+            margin-top: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Sore</h1>
+    
+    <div class="video-container">
+        <iframe 
+            src="https://gofile.io/d/4XW7yl" 
+            title="Video Player" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="download-limit-info">
+        Download limit used: 0.00 B of 6.00 GB
+    </div>
+
+</body>
+</html>
